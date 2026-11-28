@@ -1,0 +1,101 @@
+{
+  "route": "/workbench/assistant/chat",
+  "viewport": {
+    "width": 1440,
+    "height": 960
+  },
+  "shots": [
+    {
+      "name": "overview",
+      "file": "docs/screenshots/overview.png",
+      "state": {
+        "marks": [
+          "citation-mark-1",
+          "citation-mark-2",
+          "citation-mark-2",
+          "citation-mark-3",
+          "citation-mark-3",
+          "citation-mark-4"
+        ],
+        "showAllText": "查看全部来源（4）",
+        "panelOpen": "false",
+        "feedbackButtons": [
+          "有帮助",
+          "没帮助"
+        ]
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "ac1-panel",
+      "file": "docs/screenshots/ac1-panel.png",
+      "state": {
+        "clicked": 3,
+        "steps": "open,frame,scroll,highlight",
+        "activeRefNo": "3",
+        "scrollCalls": [
+          "3"
+        ],
+        "activeCards": [
+          "source-3"
+        ],
+        "cardCounts": {
+          "total": 4,
+          "highlighted": 1
+        }
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "ac4-denied",
+      "file": "docs/screenshots/ac4-denied.png",
+      "state": {
+        "deniedText": "该内容已无权查看",
+        "deniedSnippetNodes": 0,
+        "deniedMarkNodes": 0,
+        "deniedOpenButtons": 0,
+        "deniedCardText": "[4]内部结算与分成比例所属分类财务结算版本号v5更新时间2026-11-18该内容已无权查看",
+        "readableSnippets": [
+          "snippet-1",
+          "snippet-mark-1",
+          "snippet-mark-1",
+          "snippet-2",
+          "snippet-mark-2",
+          "snippet-3",
+          "snippet-mark-3"
+        ]
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "ac3-reason-dialog",
+      "file": "docs/screenshots/ac3-reason-dialog.png",
+      "state": {
+        "reasons": [
+          "dialog",
+          "答非所问",
+          "引用错误",
+          "内容过时",
+          "越权内容",
+          "其他"
+        ],
+        "counter": "0 / 200",
+        "confirmDisabled": false
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "ac2-feedback",
+      "file": "docs/screenshots/ac2-feedback.png",
+      "state": {
+        "counter": "11 / 200",
+        "confirmDisabled": false,
+        "state": "已反馈：没帮助 · 越权内容",
+        "upSelected": "false",
+        "downSelected": "true",
+        "errorText": 0
+      },
+      "consoleErrors": []
+    }
+  ]
+}

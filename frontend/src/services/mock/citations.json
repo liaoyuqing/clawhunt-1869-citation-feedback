@@ -1,0 +1,58 @@
+{
+  "messageId": "msg-0001",
+  "question": "会员在活动开始前取消场地预订，订金怎么退？线索分配后多久要跟进？年度合同金额较大时折扣由谁审批？",
+  "answer": "会员在活动开始前 48 小时取消预订的，订金全额退回[1]；48 小时内取消会收取两成手续费[2]。线索分配后 24 小时内要完成首次触达[2]，超时由主管重新分配[3]。年度合同金额较大时的折扣需要双签[3,4]。",
+  "total": 4,
+  "readable": 3,
+  "masked": 1,
+  "citations": [
+    {
+      "refNo": 1,
+      "articleId": "kb-2201",
+      "title": "会员场地预订退改规则",
+      "category": "场馆运营",
+      "version": 3,
+      "updatedAt": "2026-11-12",
+      "hasNewer": false,
+      "newVersion": null,
+      "canView": true,
+      "snippet": "会员在活动开始前 48 小时取消预订的，订金全额退回；48 小时内取消收取两成手续费。"
+    },
+    {
+      "refNo": 2,
+      "articleId": "kb-2202",
+      "title": "招商线索分配与跟进时效",
+      "category": "招商运营",
+      "version": 2,
+      "updatedAt": "2026-11-06",
+      "hasNewer": true,
+      "newVersion": 3,
+      "canView": true,
+      "snippet": "线索分配后 24 小时内必须完成首次触达，超时由主管重新分配。"
+    },
+    {
+      "refNo": 3,
+      "articleId": "kb-2203",
+      "title": "重点客户报价审批口径",
+      "category": "商务合同",
+      "version": 1,
+      "updatedAt": "2026-10-28",
+      "hasNewer": false,
+      "newVersion": null,
+      "canView": true,
+      "snippet": "年度合同金额超过 50 万元的折扣需商务负责人与财务双签。"
+    },
+    {
+      "refNo": 4,
+      "articleId": "kb-2204",
+      "title": "内部结算与分成比例",
+      "category": "财务结算",
+      "version": 5,
+      "updatedAt": "2026-11-18",
+      "hasNewer": false,
+      "newVersion": null,
+      "canView": false,
+      "snippet": "平台与场地方的季度分成按 7 比 3 结算，差额部分在下季度首月冲抵。"
+    }
+  ]
+}

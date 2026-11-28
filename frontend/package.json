@@ -1,0 +1,39 @@
+{
+  "name": "clawhunt-1869-citation-feedback",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Citation source panel and like/dislike feedback for the workbench AI assistant",
+  "scripts": {
+    "dev": "vite --port 5195 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 4195 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "shots": "node ../scripts/screenshot.mjs",
+    "evidence": "node ../scripts/evidence-logs.mjs",
+    "verify": "node ../scripts/verify-frontend.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "7.18.7",
+    "tdesign-react": "1.19.0"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.13",
+    "@types/node": "22.18.12",
+    "@types/react": "18.3.32",
+    "@types/react-dom": "18.3.7",
+    "@vitejs/plugin-react": "5.2.0",
+    "jsdom": "26.1.0",
+    "playwright": "1.65.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "3.2.7"
+  }
+}

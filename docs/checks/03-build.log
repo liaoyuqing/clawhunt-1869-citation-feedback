@@ -1,0 +1,15 @@
+$ cd frontend && npx vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 3916 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:   0.32 kB
+dist/assets/index-CcGeyJA6.css   92.02 kB │ gzip:  10.25 kB
+dist/assets/index-Bauwjsct.js   307.85 kB │ gzip: 102.03 kB
+✓ built in 26.31s
+
+
+
+EXIT=0  DURATION=28.3s

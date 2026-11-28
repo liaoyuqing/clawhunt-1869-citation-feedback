@@ -1,0 +1,252 @@
+:root {
+  --ink: #1f2329;
+  --muted: #646a73;
+  --line: #e5e6eb;
+  --brand: #0052d9;
+  --warn: #d54941;
+  --active: #fff1e8;
+}
+
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  color: var(--ink);
+  background: #f5f6f7;
+}
+
+.assistant-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px 96px;
+}
+
+.assistant-page__head h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+.assistant-page__hint {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.question-bubble {
+  background: #eef3ff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  line-height: 1.7;
+}
+
+.answer-block {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.answer-block__body {
+  margin: 0 0 14px;
+  line-height: 1.9;
+}
+
+.citation-mark {
+  border: none;
+  background: #eef3ff;
+  color: var(--brand);
+  border-radius: 4px;
+  padding: 0 3px;
+  font-size: 12px;
+  cursor: pointer;
+  vertical-align: super;
+}
+
+.citation-mark:hover {
+  background: #dbe7ff;
+}
+
+.answer-block__footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px dashed var(--line);
+  padding-top: 12px;
+}
+
+.link-button {
+  border: none;
+  background: none;
+  color: var(--brand);
+  cursor: pointer;
+  padding: 0;
+  font-size: 13px;
+}
+
+.citation-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.citation-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.citation-card--active {
+  background: var(--active);
+  border-color: #f5a623;
+  box-shadow: 0 0 0 2px rgba(245, 166, 35, 0.25);
+}
+
+.citation-card__head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.citation-card__no {
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.citation-card__title {
+  margin: 0;
+  font-size: 15px;
+}
+
+.citation-card__meta {
+  display: flex;
+  gap: 18px;
+  margin: 10px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.citation-card__meta dt {
+  margin: 0;
+}
+
+.citation-card__meta dd {
+  margin: 0;
+  color: var(--ink);
+}
+
+.citation-card__snippet {
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.8;
+  background: #fafafa;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.citation-card__snippet mark {
+  background: #fff1b8;
+  color: inherit;
+  padding: 0 1px;
+}
+
+.citation-card__denied {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 13px;
+  background: #f7f7f8;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.citation-card__newer {
+  margin: 0 0 10px;
+  font-size: 12px;
+  color: #b25f00;
+  background: #fff7e8;
+  border: 1px solid #ffe0a3;
+  border-radius: 6px;
+  padding: 8px 10px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.feedback-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.feedback-button {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 6px;
+  padding: 5px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.feedback-button--active {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: #eef3ff;
+  font-weight: 600;
+}
+
+.feedback-bar__state {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.feedback-bar__error {
+  font-size: 12px;
+  color: var(--warn);
+}
+
+.reason-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.reason-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.note-counter {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+}
+
+.note-counter--over {
+  color: var(--warn);
+}
+
+.note-warning {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--warn);
+}
+
+.missing-hint {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--warn);
+}
+
+.kb-article-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}

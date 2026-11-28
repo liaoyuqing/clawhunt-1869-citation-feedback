@@ -1,0 +1,39 @@
+# AC1 点击引用上标 → 来源面板滚动到并高亮对应编号；AC4 无权查看的引用不显示片段原文
+# recorded_at: 2026-11-28T04:16:38Z
+# generated_by: scripts/evidence-logs.mjs（数据源 shots/dom-evidence.json，由 scripts/screenshot.mjs 在真实 Chromium 中采集）
+# page: 静态预览服务端口 4195，路由 /workbench/assistant/chat，viewport 1440x960
+
+[AC1 点击上标]
+clicked_ref_no                = 3
+steps                         = open,frame,scroll,highlight
+steps_expected                = open,frame,scroll,highlight
+scroll_into_view_calls        = 1
+scroll_target                 = 3
+active_ref_no                 = 3
+active_cards                  = source-3
+card_total                    = 4
+card_highlighted              = 1
+
+[AC4 无权查看]
+denied_ref_no                 = 4
+denied_text                   = 该内容已无权查看
+denied_snippet_nodes          = 0
+denied_highlight_nodes        = 0
+denied_open_buttons           = 0
+readable_snippet_nodes        = 7
+
+[截图同帧其它观测]
+feedback_state                = 已反馈：没帮助 · 越权内容
+feedback_note_counter         = 11 / 200
+console_errors_all_shots      = 0
+
+[断言]
+steps_match_promise           = PASS
+scroll_called_once            = PASS
+scroll_target_is_clicked_card = PASS
+only_clicked_card_active      = PASS
+denied_snippet_absent         = PASS
+denied_text_present           = PASS
+console_errors_zero           = PASS
+
+RESULT=PASS

@@ -1,0 +1,55 @@
+$ cd frontend && npx vitest run --reporter=verbose
+
+
+ RUN  v3.2.7 E:/AI接单/Clawhunt/delivery/work/1869/repo/frontend
+
+ ✓ tests/highlight.spec.ts > 命中片段高亮只覆盖问题与片段的交集 > 挑出的词必须同时出现在问题与片段里 2ms
+ ✓ tests/highlight.spec.ts > 命中片段高亮只覆盖问题与片段的交集 > 只在片段里出现的词不高亮（反向对照） 1ms
+ ✓ tests/highlight.spec.ts > 命中片段高亮只覆盖问题与片段的交集 > 同一个词出现多次就有多段高亮 1ms
+ ✓ tests/highlight.spec.ts > 命中片段高亮只覆盖问题与片段的交集 > 高亮区间按起点升序且互不重叠 0ms
+ ✓ tests/highlight.spec.ts > 命中片段高亮只覆盖问题与片段的交集 > 零命中时返回单段纯文本且不报错 1ms
+ ✓ tests/highlight.spec.ts > 命中片段高亮只覆盖问题与片段的交集 > 拼接回原始文本：去标签后与原文逐字相同 0ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > 单个引用切出文本段与上标段 5ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > 多个并排编号解析成同一条上标的多个编号 1ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > 全角逗号与顿号分隔也识别 0ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > 连字符区间展开成连续编号且不重复 0ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > 没有引用时只有一个文本段 0ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > 方括号里不是数字的片段原样保留为文本 0ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > 上标出现在开头与结尾时不产生空文本段 0ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > 嵌套括号里只解析真正的数字上标 0ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > collectRefNos 对重复编号去重并保留首次顺序 0ms
+ ✓ tests/citation.spec.ts > parseCitationMarks 解析回答里的引用上标 > 空字符串返回空数组 0ms
+ ✓ tests/scroll.spec.tsx > AC1 点击引用上标后面板滚动到并高亮对应编号 > 四个步骤按 open → frame → scroll → highlight 的顺序发生，不跳步 234ms
+ ✓ tests/feedback.spec.tsx > 点赞与点踩 > 点赞后按钮进入已选态，并提交 up 199ms
+ ✓ tests/panel.spec.tsx > AC4 无权查看的引用在面板中不显示片段原文 > 无权条目只显示「该内容已无权查看」，整条卡片文本不含片段原文 227ms
+ ✓ tests/scroll.spec.tsx > AC1 点击引用上标后面板滚动到并高亮对应编号 > 滚动目标是第 3 条而不是列表顶部，且只有它带高亮 76ms
+ ✓ tests/panel.spec.tsx > AC4 无权查看的引用在面板中不显示片段原文 > 无权条目没有片段节点，也没有「在知识库中打开」按钮 89ms
+ ✓ tests/panel.spec.tsx > AC4 无权查看的引用在面板中不显示片段原文 > 反向对照：可读条目仍然有片段与高亮，不是把整块都屏蔽了 61ms
+ ✓ tests/feedback.spec.tsx > 点赞与点踩 > 点踩必须先选原因，未选时提交按钮禁用 192ms
+ ✓ tests/panel.spec.tsx > AC4 无权查看的引用在面板中不显示片段原文 > 无权条目仍然保留编号、标题与分类，编号不跳号 46ms
+ ✓ tests/panel.spec.tsx > 来源卡片字段与新版本提示 > 每条卡片给出分类、版本号与更新时间 49ms
+ ✓ tests/feedback.spec.tsx > 点赞与点踩 > 原因选项正好是需求里的五个 65ms
+ ✓ tests/panel.spec.tsx > 来源卡片字段与新版本提示 > 有新版本的条目显示 v2 → v3 提示与指向新版本的链接 52ms
+ ✓ tests/panel.spec.tsx > 来源卡片字段与新版本提示 > 没有新版本的条目不渲染提示块 43ms
+ ✓ tests/scroll.spec.tsx > AC1 点击引用上标后面板滚动到并高亮对应编号 > 四个编号逐个参数化：点谁就落在谁身上，且命中数恰为 1 256ms
+ ✓ tests/panel.spec.tsx > 在知识库中打开走工作台内部路由 > 点击后进入 /workbench/kb/article/{id}，不新开窗口 96ms
+ ✓ tests/panel.spec.tsx > 在知识库中打开走工作台内部路由 > 新版本链接打开的是同一条目的知识库路由 101ms
+ ✓ tests/scroll.spec.tsx > AC1 点击引用上标后面板滚动到并高亮对应编号 > 面板已经开着时再点上标不重复创建面板节点 102ms
+ ✓ tests/scroll.spec.tsx > AC1 点击引用上标后面板滚动到并高亮对应编号 > 点「查看全部来源」只开面板，不滚动也不高亮任何条目 48ms
+ ✓ tests/scroll.spec.tsx > AC1 点击引用上标后面板滚动到并高亮对应编号 > 面板里的条目数与引用总数一致，编号连续不缺号（含无权查看那条） 58ms
+ ✓ tests/feedback.spec.tsx > 点赞与点踩 > 补充说明 200 字可以提交，计数器显示 200 / 200 1983ms
+ ✓ tests/feedback.spec.tsx > 点赞与点踩 > 补充说明 201 字禁止提交并给出提示 1863ms
+ ✓ tests/feedback.spec.tsx > 点赞与点踩 > 提交失败时按钮回到未选中态并提示重试，不假装成功 29ms
+ ✓ tests/feedback.spec.tsx > 点赞与点踩 > 提交越权内容后已选态带上原因，供用户回看 132ms
+ ✓ tests/feedback.spec.tsx > 点赞与点踩 > 请求路径是 /api/assistant/messages/{id}/feedback 41ms
+ ✓ tests/feedback.spec.tsx > 反馈状态保持 > 先点赞再点踩，最终选中态只有点踩一个 177ms
+
+ Test Files  5 passed (5)
+      Tests  40 passed (40)
+   Start at  12:08:21
+   Duration  29.54s (transform 8.15s, setup 2.93s, collect 59.66s, tests 6.25s, environment 6.21s, prepare 709ms)
+
+
+
+
+EXIT=0  DURATION=32.5s

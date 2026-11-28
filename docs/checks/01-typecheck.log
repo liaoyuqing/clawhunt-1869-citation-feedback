@@ -1,0 +1,6 @@
+$ cd frontend && npx tsc --noEmit
+
+
+
+
+EXIT=0  DURATION=3.8s

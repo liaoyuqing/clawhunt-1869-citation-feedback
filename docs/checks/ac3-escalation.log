@@ -1,0 +1,31 @@
+# AC3 越权内容 → 复核队列优先标记 + 审计通知；非越权原因两个桩都不被调用
+# recorded_at: 2026-11-28T04:15:14Z
+# generated_by: scripts/record-backend-evidence.py
+# database: 本机 PostgreSQL，端口 55433，库 assistant_feedback
+
+[提交 reason=越权内容]
+status                        = 200
+response_priority             = high
+queue_calls_after_first       = 1
+queue_priority_after_first    = high
+outbox_rows_after_first       = 1
+audit_inline_calls            = 0
+audit_note                    = 0：通知走 outbox，不在请求路径上发送
+
+[相同原因再提交一次]
+status                        = 200
+queue_calls_after_repeat      = 1
+outbox_rows_after_repeat      = 1
+dedupe_rule                   = 仅在 reason 由非越权变为越权时入队
+
+[worker 消费 outbox]
+dispatched_events             = 1
+audit_calls_after_worker      = 1
+
+[反向对照：提交 reason=答非所问]
+status                        = 200
+response_priority             = normal
+queue_calls                   = 0
+audit_calls                   = 0
+outbox_rows                   = 0
+

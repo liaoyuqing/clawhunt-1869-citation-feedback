@@ -1,0 +1,17 @@
+# AC4 无权查看的引用：接口层不返回片段原文（组件层断言见 ac1-scroll.log 同目录的 UI 记录）
+# recorded_at: 2026-11-28T04:15:14Z
+# generated_by: scripts/record-backend-evidence.py
+# database: 本机 PostgreSQL，端口 55433，库 assistant_feedback
+
+endpoint                      = GET /api/assistant/messages/msg-0001/citations
+status                        = 200
+total_citations               = 4
+readable                      = 3
+masked                        = 1
+denied_ref_no                 = 4
+denied_snippet                = None
+denied_masked_flag            = True
+protected_phrase_hits_in_response= 0
+snippet_rendered_for_denied   = 0
+readable_snippets_non_empty   = 3
+

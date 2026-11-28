@@ -1,0 +1,19 @@
+# AC2 同一用户对同一消息提交两次，数据库只保留最后一条
+# recorded_at: 2026-11-28T04:15:14Z
+# generated_by: scripts/record-backend-evidence.py
+# database: 本机 PostgreSQL，端口 55433，库 assistant_feedback
+
+endpoint                      = POST /api/assistant/messages/msg-0001/feedback
+first_post_status             = 200
+first_reason                  = 答非所问
+second_post_status            = 200
+second_reason                 = 引用错误
+second_created_flag           = False
+rows_after_two_posts          = 1
+final_reason                  = 引用错误
+created_at_unchanged          = True
+updated_at_ge_created_at      = True
+unique_key                    = UNIQUE (message_id, user_id)
+write_statement               = INSERT .. ON CONFLICT (message_id, user_id) DO UPDATE
+pytest_summary                = 32 passed, 1 warning in 2.50s
+
